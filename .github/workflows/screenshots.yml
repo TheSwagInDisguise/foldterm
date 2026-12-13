@@ -51,6 +51,7 @@ jobs:
           name: screenshots
           path: shots/
           if-no-files-found: error
+          retention-days: 1
 
       - name: Publish to the screenshots branch
         run: |
